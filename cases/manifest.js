@@ -34,13 +34,8 @@ window.SITE = /*BEGIN*/{
   "cases": [
     "case-1-the-inner-circle.js",
     "case-2-the-quiet-ceo.js",
-    "case-3-the-founder-who-couldnt-let-go.js"
+    "case-3-the-founder-who-couldnt-let-go.js",
+    "case-4-innovation-collaboration.js"
   ],
-  "comingSoon": [
-    {
-      "number": 4,
-      "title": "Case 4",
-      "note": "Coming soon"
-    }
-  ]
+  "comingSoon": []
 }/*END*/;
